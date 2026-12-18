@@ -1,0 +1,10 @@
+# ComfyUI portable runtime and model weights (download separately)
+ComfyUI_windows_portable/
+*.7z
+*.zip
+*.gguf
+*.safetensors
+*.ckpt
+*.pt
+output/
+temp/
